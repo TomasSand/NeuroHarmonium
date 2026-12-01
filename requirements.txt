@@ -1,0 +1,9 @@
+numpy
+pandas
+matplotlib
+scikit-learn
+mne
+neurokit2
+pylsl
+python-osc
+sounddevice
